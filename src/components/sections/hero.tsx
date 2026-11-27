@@ -99,7 +99,7 @@ const HeroSection = () => {
                 <div className="md:self-start flex gap-3">
                   <Tooltip delayDuration={300}>
                     <TooltipTrigger asChild>
-                      <Link href={"#contact"}>
+                      <Link href={"/hire"}>
                         <Button
                           variant={"outline"}
                           className="block w-full overflow-hidden"

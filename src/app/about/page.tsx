@@ -211,9 +211,8 @@ function Page() {
               a drive to push the boundaries of technology.
             </p>
             <p className="mb-10">
-              When I&apos;m not coding, you can find me [Your
-              Interests/Hobbies], exploring new technologies, or sipping coffee
-              while brainstorming my next project.
+              When I&apos;m not training models, I&apos;m usually building games,
+              mods and small desktop tools.
             </p>
             <h1 className="text-3xl mb-10 lg:md-20">Stuff I use</h1>
             <div className="mb-5">
